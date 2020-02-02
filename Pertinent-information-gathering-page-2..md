@@ -1,6 +1,6 @@
 ### Benefits
 
-    **(1) It Increases Production:**
+    ****(1) It Increases Production:****
     Mechanization increases the rapidity and speed of work with which farming operations can be performed.According to D. 
     R. Bomford, “The ploughman with his three-horse am controlled three- horse; power, when given a medium-sized crawler 
     tractor controlled between 20 to 30 horse power. His output, there-fore, went up in the ratio of about 8: 1.”
