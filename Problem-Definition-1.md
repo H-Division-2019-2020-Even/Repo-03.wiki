@@ -1,4 +1,4 @@
-|Need statement:| A local road-side ground-nut seller needs a ground-nut shell removing device due to demand of raw seeds.
+**Need statement:** A local road-side ground-nut seller needs a ground-nut shell removing device due to demand of shell-less seeds.
 
 # Questions and answers
 |Questions|Answer|Objective/Function/constraint|
