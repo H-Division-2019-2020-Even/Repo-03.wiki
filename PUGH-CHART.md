@@ -5,6 +5,6 @@
 |Ease of use|7|+|+|+|Datum|
 |Use of standard parts|5|+|+|-|Datum|
 |Cost|2|-|+|+|Datum|
-|+ Score|
-|- Score|
-|Total|
+|+ Score|38|48|18|0|
+|- Score|2|0|13|0|
+|Total|36|48|5|0|
