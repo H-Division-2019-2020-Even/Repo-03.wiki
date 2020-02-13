@@ -6,4 +6,3 @@
 |Separation|Blower|Conveyer belt|2 plates one with holes and another without holes|Siever|
 |Crusher|Gear drives|Rollers|Blades|
 |Sensors|Proximity sensors|Ultrasonic sensor|IR sensor|Photoelectric sensor|
-|Materials|Metals|Fibres|
