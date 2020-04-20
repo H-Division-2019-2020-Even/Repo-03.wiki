@@ -115,6 +115,142 @@ With the introduction of mechanisation the farm income as well as the individual
 “With the introduction of mechanisation in agriculture the surplus animal power would be reduced so that large areas of land required for producing fodder for it can be utilised for producing food for human consumption. The remaining cattle population would be better attended to and better fed under mechanised agriculture, for new and nourishing varieties of feeding stuff would be grown in cultural (waste lands after reclaiming them for cultivation.” (Dr. Memoria)
 
 
+**Important arguments against mechanisation are:**
+
+**(1) Small Sized Farms:**
+
+The existence of a large farm is an essential condition for mechanisation. For proper and best utilisation of agricultural machines, holdings will have to be large and should be (bund together and not scattered in tiny plots as is the case in India. In U.S.A. the average size of a holding is about 145 acres; in Canada it is 235 acres and in U.S.S.R. it is 1,600 acres.
+
+Mechanisation has no scope in India because of the extremely small size of holdings which arc between 3 and 12 acres. Even these small holdings are not found together but scattered over the village in tiny bits. A tractor cannot be used to plough a quarter of an acre plot. This is not a valid criticism because such farm machinery like a pump set can be installed even in a small farm of half an acre.
+
+**(2) Surplus Agricultural Workers:**
+
+The basic defect of mechanisation is that it will result in too many agricultural workers becoming surplus. Millions of farmers will be thrown out of land and will have to be provided alternative sources of employment.
+
+It is impossible to provide alternative employment for millions of persons. In U.S.A. and Canada, the real problem is shortage of labour and to overcome this difficulty, machines were invented and used, as labour saving devices.
+
+But India has abundant labour and there is the necessity to use this labour and not keep, it idle. What is, therefore, useful and necessary for the Western countries, need not be so for India too. Use of farm machinery may create unemployment only in the short period. In the long run, there will be more employment opportunities.
+
+**(3) Surplus Cattle:**
+
+The adoption of farm machinery will throw not only men out of employment but it will render the existing cattle population surplus and unnecessary. To cut down the existing cattle population will be a difficult problem. But as is well known, it will indeed be beneficial for India to reduce somehow its cattle population.
+
+**(4) Poor, Illiterate and Ignorant Farmers:**
+
+The Indian farmers are, in general, poor and, therefore, will not be able to buy expensive tractors and other farm machines. Besides, the farmers are uneducated. They will not be able to understand the use as well as the working of expensive farm machinery. This criticism can be easily answered. Farmers can always join together and purchase expensive farm machinery. Or the village co-operative society can purchase it and hire it out to farmers.
+
+**(5) Imports:**
+
+India may not be in a position to produce farm machinery on a large scale. Necessarily, therefore, she will have to depend upon foreign countries. This is only a short period problem.
+
+**(6) No Increase in Productivity of Land:**
+
+Mechanisation may not increase productivity of land. In India, the crucial problem is to increase the productivity of land, because land is a scarce resource of the country. The increase in the productivity of land is much more important than the increase in the productivity of labour In a country like Japan, where mechanisation of farming is not adopted, productivity per hectare has been maximised because of intensive cultivation.
+
+**(7) Lack of Spare Parts and Service Facilities and Shortage of Power:**
+
+There is also lack of spare parts and service facilities in the rural areas, and an acute shortage of kerosene, petroleum and diesel oil. These need to be imported from abroad at a high cost and this might lead to a heavy drain on foreign exchange reserve.
+
+**Scope of Mechanisation of Agriculture in India:**
+_The prospects for wholesale mechanisation of agriculture are not very bright in India for more than one reasons:_
+
+(1) We have seen above that we have surplus farm labourers who seasonally unemployed and under­employed. Mechanisation would further result in greater unemployment.
+
+(2) The holdings are very small, while machines can be used on large farms economically and effectively.
+
+(3) As yet our production of tractors has not been sufficient to meet the requirements. Also we are short of power tillers and tyres and tubes.
+
+(4) Indian cultivators are largely ignorant and illiterate and have not yet developed the sense of receptivity for the same.
+
+(5) There is also lack of facility for standardised spare parts and servicing of machines.
+
+
+“However the following fields of agricultural activity are the logical domain of mechanisation in India, where manual methods would be insufficient and expensive:_
+
+1. Reclamation of lands infested with deep-rooted weeds and grasses like Kams, hariali, and doob by deep ploughing with the help of tractor driven implements.
+
+2. Land improvements by land leveling and grading with the help of bulldozers and other heavy machines;
+
+3. Construction of dams and reservoirs, soil and water conservation works such as contouring, terracing, bunding to check the menace of soil erosion:
+
+4. Jungle clearance and opening up virgin lands for cultivation;
+
+5. Deep ploughing, chiselling, more draining, and other operations like lifting water from great depths in the wells;
+
+6. Making roads on the farms, hauling farm produce, for processing of farm produce such as rice hulling, oil extraction, sugar cane crushing and decorticating of the groundnuts, plant protection measures like spraying, dusting and fumigation;
+
+7. Large co-operative or collective farms;
+
+8. For ploughing of clayey soils, that are difficult to handle when the time for preparation between crops, or after heavy monsoon rains and before sowing, is too short for effective results by bullock driven implements;
+
+9. Intensive and extensive cultivation in sparsely populated areas; and
+
+10. Big farmer’s holding of more than 30 acres of land.”
+
+
+**Progress of Mechanisation of Agriculture:**
+
+M.L. Darling has rightly affirmed that the plough that looks like a half open pen knife over just scratch’s the soil, the hand sickle made more for a child than for a man, the old fashioned winnowing fray that wodes the wind to shift the grain from the chaff and the receds Choffer with its waste of fodder are misplaced from their primitive but immemorial functions.” Thus it has a deep rooted impact on the economy of the region.
+
+Tractor is the basic mechanical input which largely determines the extent of use of allied machinery and equipment. There was rapid progress in the number of tractor in the country. In 1961 the country had 31000 tractors which increased to 2, 52,000 in 1966. This increase is indeed too phenomenal to be overlooked. This fact can be attributed to the incidence of this period with the green revolution. Consequently, the number of tractors increased to 4, 55,000 in 1990 and is expected to have further increase to over, 1, 90,990 during 2000-01.
+
+The number of tractors increased upto 7, 53,286 in 2002-03. The number of tractors have further increased upto 28500453..Similarly the number of tube will operated with electricity increased from 1,06,000 in 1961 to 4,55,600 in 1990 and further expected to be double of during 2000-01. The number of electric tube-wells further increased to 10, 85,000 in 2000-01. The number of power tiller was accorded 16018 year ending 2000-01. The number of tiller increased upto 46472 in 2005-06.
+
+
+**Some Suggestions:**
+
+_There are practical difficulties in the way of introduction of the machines on the farms. Some of these can be removed._
+
+(1) The Government should provide credit facilities to those farmers who are willing to purchase the machinery individually.
+
+(2) Joint farming societies may be developed to serve as machinery co­operatives in the different States.
+
+(3) Machine Stations of the type of M.T.S. or U.S.S.R. may be developed in different parts to give the tractors and servicing facilities to the cultivators on subsidized rates.
+
+(4) Cheaper types of small machines suitable for Indian conditions should be evolved. These would help the labourer to perform his task more efficiently rather than displace him. In this connection we would do well to remember what F.A.O. Development Paper has remarked; “Mechanisation should not be introduced in a hurry, or on a too large scale. To be successful it should be gradually expanded and kept within proficiency standards of those who operate it.”
+
+__Report on India’s Food Crisis and Steps to Meet suggests, Special studies should be made of the need for tractor drawn ploughs or other tillage implements, with a view to procurement and use:_
+
+(i) Where the soil areas will yield for greater increases in food production than is possible with other tillage implements, and where the cultivators have the ability, willingness, and organisation to make effective use of the implements without significant subsidy beyond loans;
+
+(ii) Where neglected and compacted soils of derelict village commons can be brought into use: and
+
+(iii) Where new land development requires heavy initial ploughing or earth moving. Even scarce foreign exchange should be allocated for such machines where the benefits are very substantial.
+
+“At the outset, it might appear that the scheme of overall mechanisation is not feasible under the present agrarian structure in India, for agricultural sector may not presently invest huge sums of money; and it would be difficult to create big farms required for mechanised agriculture compulsorily.”
+
+_Therefore, we suggest that the Government should extend the scheme gradually on the following lines:_
+
+(i) Complete mechanization should first be extended to the state farms,
+
+(ii) The vast, sub-marginal newly reclaimed areas should be brought under mechanisation.
+
+(iii) It should be extended over to such lands where co-operative joint farming societies have been formed.
+
+(iv) It should also be extend to the old co-operative farms which have enough areas in compact blocks and have enough scope for mechanisation of agriculture.
+
+(v) Private big farmers should be induced to adopt mechanisation, “for the use of more efficient equipment is one of the principal ways by which productivity per man and per acre, and hence living standards can be raised.”
+
+   **Existing solutions to the problem:**
+   
+   Animal operated seed sowing machines and few machines which work on the electricity and batteries and human operated 
+   machines.
+
+     For sowing seeds:
+     1)MANUAL SEED AND FERTILIZER DRILL.
+     2)SEED DRILL.
+     3)LOW COST SEED DRILL.
+
+     For plantation:
+     1)MANUAL RICE TRANSPLANTER.
+     2)ANIMAL DRAWN MULTICROP PLANTER.
+     
+     For harvesting:
+     1)CROP HARVESTING MACHINE.
+     2)GRAIN HARVESTING MACHINE.
+
+
+
 
 
 
