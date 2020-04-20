@@ -32,6 +32,7 @@
 |03|Machine should be user friendly.|
 
 ### Problem definition 1.1
+Design a semi-automatic groundnut shell remover machine,which is portable and easy to use. 
 
 
 ### Identify Constraints
@@ -42,4 +43,19 @@
 |03|Weight reduction|
 |04|Size|
 
+### Problem definition 1.2
+Design a semiautomatic ground nut shell remover machine, which is portable and easy to use. The minimum budget to build the machine should be rupees 3000 and it should not be made of toxic materials.
 
+### Establish  functions
+
+|SL.NO|Functions|
+|--|--|
+|01|Machine should identify presence of seeds|
+|02|Shelling of groundnuts|
+|03|Separation of seeds and shells|
+|04|If there is absence of groundnuts, then it should stop working| 
+|05|It should indicate task completion|
+
+### Problem Definition 1.3
+
+Design a semiautomatic ground nut shell removing machine, which is capable of shelling of groundnuts accurately. It should be user-friendly. The minimum budget to build the machine should be rupees 3000.It should be durable.It shouldn't work if there is no presence of groundnuts in container.  The machine should indicate the user once the shelling is done that indicates task is completed.
